@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-brand-pink: #FF4F8B;
+  --color-brand-lightpink: #FFC0CB;
+  --color-brand-deeppink: #E03570;
+  --color-brand-dark: #0A0A0A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #000000;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+}
